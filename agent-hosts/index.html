@@ -62,10 +62,10 @@ too.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="the-built-in-host">The built-in host</h2><a class="sl-anchor-link" href="#the-built-in-host"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The built-in host”</span></a></div>
 <p>The install sets up an agent host next to the server, the built-in host. It runs as the account that installed
 Anorak, the same way the server does, and uses that account’s own Claude Code, Codex, OpenCode, Gemini CLI and Antigravity, those the install set up. It runs agents only for the
-instance’s owner.</p>
+instance’s owner. To run agents for other people now, see <a href="/install-and-upgrade/#using-anorak-with-a-team-today">Using Anorak with a team today</a>.</p>
 <p>Every repository uses the built-in host unless a repository admin picks another host, or none, under the
 repository’s <strong>Settings → Agents</strong>.</p>
-<p>On an install for several people, the same list also offers <strong>Each person’s own container</strong>: each person’s tasks and
+<p>On a multi-user install, which isn’t out yet, the same list also offers <strong>Each person’s own container</strong>: each person’s tasks and
 terminals then run in their own agent host on the server, signed in with their own account. Someone
 who has none yet is told to set it up in <strong>Settings → AI → Agents</strong>. Taking over a task moves its next turns into the
 new driver’s container, starting from the task’s branch; anything the previous driver hadn’t pushed stays in theirs.
@@ -807,7 +807,8 @@ hasn’t saved yet is lost, and whatever is left on the machine is for its admin
 repository</strong>.</li>
 </ul>
 <p>The second setting decides who may use agents, but it doesn’t give anyone a host: the built-in host only ever runs the
-owner’s agents. Someone else also needs a host whose sandbox config runs agents for them.</p>
+owner’s agents. Someone else also needs a host whose sandbox config runs agents for them: see
+<a href="/install-and-upgrade/#using-anorak-with-a-team-today">Using Anorak with a team today</a>.</p>
 <p>Each repository also has an <strong>Agents</strong> unit, on by default, which a repository admin can turn off under
 <strong>Settings → Repository</strong>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="accounts-and-terms">Accounts and terms</h2><a class="sl-anchor-link" href="#accounts-and-terms"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Accounts and terms”</span></a></div>

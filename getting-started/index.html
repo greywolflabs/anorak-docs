@@ -66,8 +66,8 @@ describes.</p>
 <p>The install script ends with the address Anorak answers on, such as <code dir="auto">http://&lt;your machine&gt;:3000/</code>, or
 <code dir="auto">https://&lt;your domain&gt;/</code> when you installed it with a domain. Open it and sign in with the owner account you made
 during the install.</p>
-<p>The owner account is a site administrator and the instance’s owner. On a single-user install, it’s the only
-account that runs agents.</p>
+<p>The owner account is a site administrator and the instance’s owner. Out of the box, it’s the only
+account that runs agents (<a href="/install-and-upgrade/#using-anorak-with-a-team-today">Using Anorak with a team today</a>).</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="2-home">2. Home</h2><a class="sl-anchor-link" href="#2-home"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “2. Home”</span></a></div>
 <p>After you sign in, Anorak opens <strong>Home</strong>: the <a href="/ai-workspace/">AI workspace</a> with no task open. On the left is
 <a href="/ai-workspace/#the-task-list">the task list</a> every AI page shows, with all your repositories; <strong>New task</strong> at its
@@ -226,9 +226,9 @@ Gitea’s
 <p>Sign-up is off. To add someone, open <strong>Site Administration → User Accounts → Invite links</strong> and make a link. Anorak
 sends no email, so send the link yourself. It works once, and lasts 7 days unless you pick 1 to 30
 (<a href="/install-and-upgrade/#invite-people">more on invites</a>).</p>
-<p>On a single-user install, invited people use Git, issues, pull requests and comments, and can read the tasks of
-repositories whose code they can read. They can’t start tasks: the built-in agent host runs only the owner’s
-agents.</p>
+<p>Invited people use Git, issues, pull requests and comments, and can read the tasks of repositories whose code they
+can read. Out of the box they can’t start tasks, because the built-in agent host runs only the owner’s agents:
+<a href="/install-and-upgrade/#using-anorak-with-a-team-today">Using Anorak with a team today</a> says how to let them.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="what-works-as-in-gitea">What works as in Gitea</h2><a class="sl-anchor-link" href="#what-works-as-in-gitea"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “What works as in Gitea”</span></a></div>
 <p>Anything this site doesn’t cover works as Gitea documents it. Anorak is built on Gitea 28, so these links go to
 Gitea 28’s docs:</p>
